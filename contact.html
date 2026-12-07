@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hive Technology Club</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #080d45, #17236d);
+    color: white;
+}
+
+header {
+    height: 63px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 23%;
+    background: #080d45;
+}
+
+.logo h1 {
+    font-size: 32px;
+}
+
+.logo p {
+    font-size: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    border-bottom: 2px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h1>HIVE</h1>
+        <p>TECHNOLOGY CLUB</p>
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="events.html">EVENTS</a>
+        <a href="contact.html">CONTACT US</a>
+    </nav>
+</header>
+
+
+
+
+
+
+<style>
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.contact-container {
+    width: 54.5%;
+    min-height: 656px;
+    background: #f2f4fc;
+    color: #10163f;
+    padding: 43px 30px;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.contact-title h2 {
+    font-size: 42px;
+}
+
+.contact-title p {
+    font-size: 19px;
+    color: #333;
+}
+
+form {
+    width: 72%;
+    margin: auto;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    color: #222;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #444;
+    border-radius: 6px;
+    outline: none;
+    background: white;
+}
+
+.form-group input {
+    height: 39px;
+}
+
+.form-group textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4000a5;
+}
+
+.submit-btn {
+    display: block;
+    margin: 22px auto;
+    width: 192px;
+    height: 44px;
+    background: #4000a5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #26006d;
+}
+</style>
+
+<main>
+<section class="contact-container">
+
+<div class="contact-title">
+    <h2>CONTACT US</h2>
+    <p>GET IN TOUCH WITH US</p>
+</div>
+
+<form id="contactForm">
+
+    <div class="form-group">
+        <label for="name">NAME</label>
+        <input type="text" id="name" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" required>
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="form-group">
+        <label for="mobile">MOBILE NUMBER</label>
+        <input type="tel" id="mobile" required>
+    </div>
+
+    <div class="form-group">
+        <label for="subject">SUBJECT</label>
+        <input type="text" id="subject" required>
+    </div>
+
+    <div class="form-group">
+        <label for="message">MESSAGE</label>
+        <textarea id="message" required></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">
+        SEND MESSAGE
+    </button>
+
+</form>
+</section>
+</main>
+
+<footer>
+    <p>© 2024 HIVE TECHNOLOGY CLUB. All rights reserved.</p>
+</footer>
+
+<style>
+footer {
+    height: 77px;
+    background: #f6f8fc;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+@media(max-width: 700px) {
+    header {
+        padding: 15px;
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contact-container {
+        width: 95%;
+        padding: 30px 15px;
+    }
+
+    form {
+        width: 95%;
+    }
+
+    .contact-title h2 {
+        font-size: 32px;
+    }
+}
+</style>
+
+</body>
+</html>
