@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hive Technology Club | Register</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy: #07143d;
+      --deep: #07112f;
+      --blue: #172d91;
+      --purple: #5632df;
+      --ink: #111936;
+      --muted: #6c7488;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(115deg, rgba(3,12,34,.82), rgba(5,20,53,.63)),
+        url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=85")
+        center/cover fixed no-repeat,
+        #091735;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+    }
+
+    .site {
+      width: min(1120px, 100%);
+      min-height: 680px;
+      background: #fff;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0,0,0,.38);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero {
+      min-height: 215px;
+      position: relative;
+      color: white;
+      background:
+        linear-gradient(100deg, rgba(5,17,56,.96), rgba(10,28,79,.79)),
+        url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80")
+        center/cover;
+    }
+
+    .navbar {
+      height: 82px;
+      padding: 0 8.5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border: 2px solid #e5eaff;
+      clip-path: polygon(50% 0, 94% 24%, 94% 75%, 50% 100%, 6% 75%, 6% 24%);
+      display: grid;
+      place-items: center;
+      color: #d9e4ff;
+      font-size: 20px;
+      background: rgba(255,255,255,.08);
+    }
+
+    .brand-name {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 7px;
+      letter-spacing: 1.5px;
+      margin-top: 4px;
+      text-align: center;
+    
+    }
+
+
+
+
+
+
+    nav {
+      display: flex;
+      gap: 27px;
+      align-items: center;
+    }
+
+    nav a {
+      color: #f4f6ff;
+      text-decoration: none;
+      font-size: 14px;
+      transition: .2s;
+    }
+
+    nav a:hover {
+      color: #9eabff;
+    }
+
+    .hero-decoration {
+      position: absolute;
+      right: 4%;
+      bottom: -2px;
+      width: 110px;
+      height: 82px;
+      background: linear-gradient(135deg, transparent 30%, rgba(44,56,220,.95) 31% 58%, transparent 59%);
+      opacity: .9;
+    }
+
+    .main {
+      flex: 1;
+      min-height: 410px;
+      margin-top: -2px;
+      padding: 0 22px 46px;
+      background: linear-gradient(to bottom, #f8faff 0%, #fff 100%);
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .form-card {
+      width: min(650px, 100%);
+      margin-top: -108px;
+      position: relative;
+      z-index: 3;
+      background: #fff;
+      border-radius: 18px;
+      padding: 30px 34px 26px;
+      box-shadow: 0 12px 38px rgba(19,35,80,.13);
+      border: 1px solid rgba(20,35,85,.06);
+    }
+
+    .form-card::before,
+    .form-card::after {
+      content: "";
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      pointer-events: none;
+      background-image: radial-gradient(#9aa5c2 1.7px, transparent 1.8px);
+      background-size: 12px 12px;
+      opacity: .72;
+    }
+
+    .form-card::before {
+      top: 0;
+      right: 0;
+      transform: translate(10px,-8px);
+    }
+
+    .form-card::after {
+      bottom: 0;
+      left: 0;
+      transform: translate(-10px,12px);
+    }
+
+    h1 {
+      text-align: center;
+      color: #101a3b;
+      font-size: clamp(25px, 3vw, 35px);
+      margin-bottom: 8px;
+      letter-spacing: -.7px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #242b3c;
+      font-size: 20px;
+      margin-bottom: 28px;
+    }
+
+    form {
+      width: min(100%, 420px);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 11px 12px;
+    }
+
+    .field {
+      position: relative;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      border: 1px solid #dfe3ec;
+      border-radius: 9px;
+      background: #fff;
+      color: #202638;
+      font: 14px Arial, sans-serif;
+      outline: none;
+      box-shadow: 0 2px 6px rgba(10,25,65,.035);
+      transition: border-color .2s, box-shadow .2s;
+    }
+
+    .field input,
+    .field select {
+      height: 42px;
+      padding: 0 13px;
+    }
+
+    .field textarea {
+      min-height: 68px;
+      resize: vertical;
+      padding: 11px 13px;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: #4b55d7;
+      box-shadow: 0 0 0 3px rgba(75,85,215,.10);
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: #30333b;
+      opacity: 1;
+    }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    .select-wrap select {
+      appearance: none;
+      color: #30333b;
+    }
+
+    .select-wrap::after {
+      content: "⌄";
+      position: absolute;
+      right: 13px;
+      top: 9px;
+      color: #727b91;
+      pointer-events: none;
+    }
+
+    .terms {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 7px;
+      margin: 12px 0 14px;
+      font-size: 14px;
+      color: #171b29;
+    }
+
+    .terms input {
+      width: 15px;
+      height: 15px;
+      accent-color: #4e37d5;
+      cursor: pointer;
+    }
+
+    .submit-btn {
+      width: 100%;
+      height: 43px;
+      border: 0;
+      border-radius: 9px;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      background: linear-gradient(100deg, #172e91, #5630df);
+      box-shadow: 0 5px 12px rgba(54,48,190,.17);
+      transition: transform .2s, filter .2s;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+
+
+
+
+
+
+.footer {
+      min-height: 58px;
+      padding: 12px 8.5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+      border-top: 1px solid #edf0f5;
+      color: #303747;
+      font-size: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .socials {
+      display: flex;
+      gap: 13px;
+      align-items: center;
+    }
+
+    .socials a {
+      width: 20px;
+      height: 20px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #f0f2f8;
+      color: #28345c;
+      font-size: 11px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .corner-art {
+      position: absolute;
+      left: 0;
+      top: 25px;
+      color: #6c56d9;
+      opacity: .55;
+      font-size: 34px;
+    }
+
+    .side-dots {
+      position: absolute;
+      right: 25px;
+      top: 195px;
+      width: 45px;
+      height: 65px;
+      background-image: radial-gradient(#9aa5c2 1.5px, transparent 1.6px);
+      background-size: 11px 11px;
+      opacity: .6;
+    }
+
+    @media (max-width: 650px) {
+      body {
+        padding: 0;
+        background-attachment: scroll;
+      }
+
+      .site {
+        min-height: 100vh;
+      }
+
+      .hero {
+        min-height: 180px;
+      }
+
+      .navbar {
+        height: auto;
+        min-height: 76px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 13px;
+      }
+
+      .brand-name {
+        font-size: 19px;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        padding-bottom: 5px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .main {
+        padding: 0 14px 30px;
+      }
+
+      .form-card {
+        margin-top: -82px;
+        padding: 25px 18px 22px;
+      }
+
+      .subtitle {
+        font-size: 17px;
+        margin-bottom: 22px;
+      }
+
+      .fields {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .full {
+        grid-column: auto;
+      }
+
+      .footer {
+        padding: 13px 5%;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+
+    <header class="hero">
+      <div class="navbar">
+
+        <a class="brand" href="#" aria-label="Hive Technology Club home">
+          <span class="brand-mark">✦</span>
+
+          <span>
+            <span class="brand-name">HIVE</span>
+            <span class="brand-sub">TECHNOLOGY CLUB</span>
+          </span>
+        </a>
+
+        <nav aria-label="Main navigation">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Events</a>
+          <a href="#register">Join Us</a>
+          <a href="#">Contact</a>
+        </nav>
+
+      </div>
+
+      <div class="hero-decoration"></div>
+    </header>
+
+
+
+
+
+
+
+    <main class="main">
+
+      <span class="corner-art">⌁</span>
+      <span class="side-dots"></span>
+
+      <section class="form-card" id="register">
+
+        <h1>Join Hive Technology Club</h1>
+        <p class="subtitle">Registration Form</p>
+
+        <form id="registrationForm">
+
+          <div class="fields">
+
+            <div class="field">
+              <input type="email" name="email"
+                placeholder="Email Address ✉"
+                aria-label="Email Address" required>
+            </div>
+
+            <div class="field">
+              <input type="text" name="fullName"
+                placeholder="Full Name"
+                aria-label="Full Name" required>
+            </div>
+
+            <div class="field">
+              <input type="tel" name="phone"
+                placeholder="Phone Number ☎"
+                aria-label="Phone Number" required>
+            </div>
+
+            <div class="field">
+              <input type="tel" name="mobile"
+                placeholder="Mobile Number"
+                aria-label="Mobile Number">
+            </div>
+
+            <div class="field select-wrap">
+              <select name="specialization"
+                aria-label="Specialization / Role" required>
+
+                <option value="" selected disabled>
+                  Specialization / Role
+                </option>
+
+                <option>Student</option>
+                <option>Web Development</option>
+                <option>Programming</option>
+                <option>Cybersecurity</option>
+                <option>Artificial Intelligence</option>
+                <option>Other</option>
+
+              </select>
+            </div>
+
+            <div class="field">
+              <input type="text" name="organization"
+                placeholder="Organization / Company"
+                aria-label="Organization / Company">
+            </div>
+
+            <div class="field full">
+              <textarea name="reason"
+                placeholder="Why do you want to join?"
+                aria-label="Why do you want to join?"
+                required></textarea>
+            </div>
+
+            <div class="field">
+              <input type="password" id="password"
+                name="password"
+                placeholder="Password 🔒"
+                aria-label="Password"
+                minlength="8" required>
+            </div>
+
+            <div class="field">
+              <input type="password" id="confirmPassword"
+                name="confirmPassword"
+                placeholder="Confirm Password"
+                aria-label="Confirm Password"
+                minlength="8" required>
+            </div>
+
+          </div>
+
+          <label class="terms">
+            I agree to the Terms and Conditions
+            <input type="checkbox" id="terms" required>
+          </label>
+
+          <button class="submit-btn" type="submit">
+            Register Membership
+          </button>
+
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+
+      <div class="socials" aria-label="Social media links">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Twitter">♥</a>
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Website">∞</a>
+      </div>
+
+      <p>© Alriyadah &amp; Hive Club 2026</p>
+
+    </footer>
+
+  </div>
+
+  <script>
+    const form = document.getElementById('registrationForm');
+
+    form.addEventListener('submit', function (event) {
+
+      event.preventDefault();
+
+      const password =
+        document.getElementById('password').value;
+
+      const confirmPassword =
+        document.getElementById('confirmPassword').value;
+
+      if (password !== confirmPassword) {
+
+        alert('Passwords do not match. Please try again.');
+
+        document.getElementById('confirmPassword').focus();
+
+        return;
+      }
+
+      alert('Your form is ready! Connect it to a backend to save registrations.');
+
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
