@@ -1,0 +1,341 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #14213d;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #e9c46a;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #e9c46a;
+}
+
+.navbar ul a.active {
+    color: #e9c46a;
+}
+
+/* Navigation Button */
+.nav-button,
+.join-btn,
+.main-btn {
+    background-color: #6246ea;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.join-btn:hover,
+.main-btn:hover {
+    background-color: #5035d0;
+    color: white !important;
+}
+
+/* Mobile Menu Button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #14213d, #6246ea);
+    color: white;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e9c46a;
+}
+
+.hero p {
+    margin: 15px 0;
+    line-height: 1.8;
+}
+
+.small-title {
+    color: #e9c46a;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #6246ea;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #5035d0;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid #e9c46a;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background-color: #e9c46a;
+    color: #14213d;
+}
+
+/* General Sections */
+.section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.about-preview,
+.events-section,
+.why-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: #6246ea;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* Cards */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.card,
+.event-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 230px;
+    max-width: 330px;
+    box-shadow: 0 3px 12px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover,
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #ccc;
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #6246ea;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* About Page Hero */
+.about-hero {
+    background: linear-gradient(135deg, #14213d, #6246ea);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about-hero h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.about-hero p {
+    margin-top: 10px;
+}
+
+/* About Content */
+.about-content {
+    padding: 50px 8%;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.about-content h2 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #6246ea;
+}
+
+.about-content p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+.about-content ul {
+    list-style-position: inside;
+    margin-top: 10px;
+}
+
+/* Footer */
+.footer,
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h2 {
+    color: #e9c46a;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 15px 0;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 450px;
+    }
+}
