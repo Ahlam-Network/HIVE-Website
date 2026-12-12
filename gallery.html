@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIVE Technology Club | Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>HIVE Technology Club</h1>
+        <p>Welcome to our Gallery</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html" class="active">Gallery</a>
+    </nav>
+
+    <main>
+        <section class="gallery-section">
+            <h2>Our Gallery</h2>
+            <p>Explore our activities, events and special moments.</p>
+
+            <div class="gallery-container">
+                <article class="gallery-card">
+                    <div class="gallery-image"> 
+                        <img src="images/e1.jpeg" alt="Hive Technology Club Workshop and Technology Events">
+                    </div>
+                    <h3>Technology Events</h3>
+                    <p>Our technology activities and annual tech talks.</p>
+                </article>
+            
+                      <article class="gallery-card">
+                    <div class="gallery-image"> 
+                        <img src="images/e2.jpeg" alt="Hive Technology Club Workshop and Technology Events">
+                    </div>
+                   <h3>Team Activities</h3>
+                    <p>Our teamwork moments, hackathons, and club meetups.</p>
+                
+                </article>
+
+                 
+
+                <article class="gallery-card">
+                    <div class="gallery-image"> 
+                        <img src="images/e3.jpeg" alt="Hive Technology Club Coding Workshop">
+                    </div>
+                    <h3>Workshops</h3>
+                    <p>Hands-on coding sessions and knowledge sharing.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+ <div id="galleryModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button type="button" class="close-btn" id="closeModal" aria-label="Close">&times;</button>
+            <div id="modalMedia" class="modal-media"></div>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 HIVE Technology Club. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
