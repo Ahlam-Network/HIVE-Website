@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech FAQ - Hive Technology Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hive Technology Club</h1>
+    <p class="subtitle">Technology Frequently Asked Questions FAQ</p>
+
+    <nav>
+        <a href="news.html">News</a>
+        <a href="faq.html" class="active">FAQ</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div style="text-align: center; margin-bottom: 15px;">
+        <input type="text" id="FaqSearch"
+        onkeyup="searchFaq()"
+        placeholder="Search tech questions (AI, coding, tools)"
+        style="width: 100%; max-width: 450px; padding: 8px; border-radius: 5px; border: 2px solid blue;">
+    </div>
+
+    <div class="card">
+        <summary>What technology tracks are covered in the club?</summary>
+        <p>We focus on web development, programming, AI, cyber security.</p>
+    </div>
+
+    <div class="card">
+        <summary>Do I need prior coding experience to join?</summary>
+        <p>No prior experience is required for beginners. We start with core concepts and move to hands-on tech.</p>
+    </div>
+
+    <div class="card">
+        <summary>What tools or software should I prepare?</summary>
+        <p>A modern web browser, basic familiarity with your OS.</p>
+    </div>
+
+</main>
+
+<script>
+function searchFaq() {
+
+    let word = document.getElementById('FaqSearch').value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+
+        let text = card.textContent.toLowerCase();
+
+        if (text.includes(word)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+}
+</script>
+
+</body>
+</html>
