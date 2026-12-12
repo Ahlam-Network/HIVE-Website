@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News | Hive Technology Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hive Technology Club</h1>
+    <nav>
+        <p class="subtitle">Latest Tech News & Updates</p>
+        <a href="news.html" class="active">News</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div style="text-align: center; margin-bottom: 15px;">
+        <button class="filter-btn active"
+        onclick="filtertech('all', this)">All Tech</button>
+
+        <button class="filter-btn"
+        onclick="filtertech('AI, cloud', this)">AI, Cloud</button>
+
+        <button class="filter-btn"
+        onclick="filtertech('cybersecurity', this)">Cybersecurity</button>
+
+        <button class="filter-btn"
+        onclick="filtertech('webDev', this)">Web Dev</button>
+    </div>
+
+    <div class="card">
+        <span class="badge">AI, cloud</span>
+        <h3>Generative AI & Cloud Computing</h3>
+        <small>Published December 11, 2026</small>
+        <p>Explore how modern cloud platforms and AI models power smart applications.</p>
+    </div>
+
+    <div class="card">
+        <span class="badge">cybersecurity</span>
+        <h3>Ethical Hacking Session</h3>
+        <small>Published December 5, 2026</small>
+        <p>Learn practical techniques to protect web applications and weak authentication.</p>
+    </div>
+
+    <div class="card">
+        <span class="badge">webDev</span>
+        <h3>Modern Frontend & Backend</h3>
+        <small>Published December 8, 2026</small>
+        <p>Building scalable web apps using modern frameworks and APIs.</p>
+    </div>
+
+</main>
+
+<script>
+function filtertech(track, btn) {
+
+    document.querySelectorAll(".filter-btn").forEach(b => {
+        b.classList.remove("active");
+    });
+
+    btn.classList.add("active");
+
+    document.querySelectorAll(".card").forEach(card => {
+
+        let badge = card.querySelector(".badge").textContent;
+
+        if (track === "all" || badge === track) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+}
+</script>
+
+</body>
+</html>
